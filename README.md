@@ -1,16 +1,12 @@
 # myapp
 
-A new Flutter project.
+<img width="403" height="681" alt="image" src="https://github.com/user-attachments/assets/13dde096-eca9-4cb1-81c0-39cdb2d3d3bd" />
+<img width="1232" height="714" alt="image" src="https://github.com/user-attachments/assets/d6e6628d-d43e-41d4-bdb9-fae5660ab9dc" />
 
-## Getting Started
+Widget Reutilizable: En lugar de escribir el mismo código 5 veces, creé la función tarjetaEstudio. Esto hace que tu app sea más rápida y fácil de mantener.
 
-This project is a starting point for a Flutter application.
+BoxShadow: Añadí una sombra sutil para darle ese efecto de profundidad que se ve en tu imagen original.
 
-A few resources to get you started if this is your first Flutter project:
+Row & Column: Usé una fila (Row) para separar la imagen del texto, y una columna (Column) interna para que el nombre del negocio esté debajo del nombre del servicio.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Responsive: Al usar un Container con anchos definidos para la imagen, te aseguras de que se vea bien en diferentes tamaños de pantalla.
